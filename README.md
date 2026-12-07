@@ -2,12 +2,13 @@
 
 Paul Oh’s personal reading library. Public, fast, and hosted on GitHub Pages.
 
-**Read:** https://ohpaul.github.io/reading-library/
+**Read:** https://ohpaul.com/reading-library/
 
-Two initial entries:
+The collection includes:
 
 - Scott Wu on enterprise sales, with notes covering both image panels and full-resolution originals.
 - David Ch on consumer apps, with structured notes from the full X Article.
+- Paul Graham’s “Maker’s Schedule, Manager’s Schedule,” with concise notes and the original essay linked.
 
 ## Browse
 
@@ -17,7 +18,7 @@ The home page lists titles, authors, and publication dates in a single column. O
 
 Send a source link to the agent working on this repo, or edit `content/entries.json` directly. Each record contains:
 
-- A unique lowercase `id`, `title`, `author`, `curator`, `kind`, publication `date`, and `saved` date.
+- A unique lowercase `id`, `title`, `author`, `curator`, `kind`, publication `date` (YYYY-MM-DD, or YYYY-MM when only the month is known), and `saved` date.
 - `topics`, a short `description`, a `lead`, reading `minutes`, and source URLs/labels.
 - `originalTitle` and `context` for attribution and the source’s limitations.
 - `sections`: each with `title`, `paragraphs`, and optional `bullets`.

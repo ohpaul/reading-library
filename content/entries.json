@@ -7,7 +7,10 @@
     "kind": "Image essay",
     "date": "2026-12-06",
     "saved": "2026-12-07",
-    "topics": ["Enterprise sales", "Company building"],
+    "topics": [
+      "Enterprise sales",
+      "Company building"
+    ],
     "description": "Partner on the outcome. Prove the savings. Be honest about where you can help.",
     "lead": "Scott Wu’s approach to enterprise sales starts with understanding the customer’s business. These notes bring together all eight sections from Founder Mode’s two image panels, based on Wu’s conversation with David Senra.",
     "source": "https://x.com/Founder_Mode_/status/2129711325924442266/photo/1",
@@ -116,7 +119,11 @@
     "kind": "Article",
     "date": "2026-09-24",
     "saved": "2026-12-07",
-    "topics": ["Consumer apps", "Product design", "Company building"],
+    "topics": [
+      "Consumer apps",
+      "Product design",
+      "Company building"
+    ],
     "description": "Find a real behavior, design the repeat loop, and ship something small enough to learn from.",
     "lead": "David Ch argues that the opportunity in consumer mobile apps has shifted from technical execution toward demand, product judgment, and distribution. These reading notes follow the full article from the initial argument through its six-step launch process.",
     "source": "https://x.com/i/article/2101604783157108736",
@@ -228,6 +235,55 @@
           "Publish, make content about the problem, and observe actual use.",
           "Look at onboarding exits, first-action completion, next-day and next-week returns, reviews, and payment.",
           "Improve the parts that fail, then release again. The goal of the first version is evidence that people want it."
+        ]
+      }
+    ],
+    "images": []
+  },
+  {
+    "id": "makers-schedule-managers-schedule",
+    "title": "Maker’s Schedule, Manager’s Schedule",
+    "author": "Paul Graham",
+    "curator": "Paul Graham",
+    "kind": "Essay",
+    "date": "2009-07",
+    "saved": "2026-12-07",
+    "topics": [
+      "Work",
+      "Company building"
+    ],
+    "description": "Why a short meeting can carry a much larger cost for someone making things.",
+    "lead": "Notes on protecting time for focused work.",
+    "source": "https://www.paulgraham.com/makersschedule.html",
+    "sourceLabel": "Read the original essay",
+    "originalTitle": "Maker’s Schedule, Manager’s Schedule",
+    "relatedSource": "https://www.paulgraham.com/articles.html",
+    "relatedLabel": "More essays by Paul Graham",
+    "context": "Paraphrased notes from the full essay. Published July 2009; the source does not specify a day.",
+    "minutes": 2,
+    "sections": [
+      {
+        "title": "Two ways to organize a day",
+        "paragraphs": [
+          "Managers can work in appointment-sized intervals. Programmers and writers often need an uninterrupted morning or afternoon to make meaningful progress."
+        ]
+      },
+      {
+        "title": "The cost exceeds the meeting",
+        "paragraphs": [
+          "An appointment can divide a useful stretch into unusable fragments. Anticipating the interruption may also discourage someone from beginning difficult work beforehand."
+        ]
+      },
+      {
+        "title": "Group meetings together",
+        "paragraphs": [
+          "Graham describes batching founder conversations into office hours near the end of his day. At his earlier startup, he separated business tasks from programming by working on them at different times."
+        ]
+      },
+      {
+        "title": "Make the tradeoff understood",
+        "paragraphs": [
+          "An informal introductory meeting can be inexpensive for one person and disruptive for another. Graham asks people arranging meetings to recognize this difference and protect the longer stretches their collaborators need."
         ]
       }
     ],

@@ -16,7 +16,7 @@ const esc = (text) =>
 const date = (text) =>
   new Intl.DateTimeFormat("en", {
     month: "short",
-    day: "numeric",
+    ...(text.length === 7 ? {} : { day: "numeric" }),
     year: "numeric",
     timeZone: "UTC",
   }).format(new Date(text));

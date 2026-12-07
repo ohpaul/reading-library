@@ -7,7 +7,7 @@ test("browse an organized collection without search or topic controls", async ({
   await expect(
     page.getByRole("heading", { name: "Library", exact: true }),
   ).toBeVisible();
-  await expect(page.locator(".entry-card")).toHaveCount(2);
+  await expect(page.locator(".entry-card")).toHaveCount(3);
   await expect(
     page.getByRole("link", { name: "GitHub", exact: true }),
   ).toHaveCount(0, { timeout: 100 });
@@ -102,7 +102,7 @@ test("static reading works with JavaScript disabled", async ({
   const context = await browser.newContext({ javaScriptEnabled: false });
   const page = await context.newPage();
   await page.goto(baseURL);
-  await expect(page.locator(".entry-card")).toHaveCount(2);
+  await expect(page.locator(".entry-card")).toHaveCount(3);
   await page
     .getByRole("link", { name: /How to sell to the biggest companies/ })
     .click();
@@ -119,7 +119,7 @@ test("restricted local storage does not prevent browsing", async ({ page }) => {
     }),
   );
   await page.goto("./");
-  await expect(page.locator(".entry-card:visible")).toHaveCount(2);
+  await expect(page.locator(".entry-card:visible")).toHaveCount(3);
   await page
     .getByRole("link", { name: /How to sell to the biggest companies/ })
     .click();
@@ -163,4 +163,17 @@ test("an older cached stylesheet cannot restore blue links or collapse metadata"
     /Scott Wu\s+Dec 6, 2026/,
     { useInnerText: true },
   );
+});
+
+
+test("Paul Graham essay keeps its source and month-only date", async ({ page }) => {
+  await page.goto("./");
+  const entry = page.locator(".entry-card").filter({ hasText: "Paul Graham" });
+  await expect(entry.locator("time")).toHaveText("Jul 2009");
+  await entry.getByRole("link", { name: "Maker’s Schedule, Manager’s Schedule" }).click();
+  await expect(page.locator(".reading-section")).toHaveCount(4);
+  await expect(page.getByRole("link", { name: "Read the original essay" })).toHaveAttribute("href", "https://www.paulgraham.com/makersschedule.html");
+  await expect(page.locator(".reader-meta")).toHaveText("Paul Graham · Jul 2009");
+  await expect(page.locator("article")).toContainText("Paraphrased notes");
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
