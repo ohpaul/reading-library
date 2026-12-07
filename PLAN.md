@@ -21,5 +21,5 @@
 - [x] Generate two complete, credited reading entries and their local assets.
 - [x] Build a responsive collection and reader, including progressive enhancement.
 - [x] Run E2E; inspect screenshots produced by shot; fix observed issues.
-- [ ] Create public GitHub repo; configure and deploy Pages; verify the live URL.
+- [x] Create public GitHub repo; configure and deploy Pages; verify the live URL.
 - [x] Document adding entries and repeatable checks, retaining a verification report.

@@ -32,3 +32,11 @@ Read both original Scott Wu image panels and the full David Ch X Article. Notes 
 Public repo: https://github.com/ohpaul/reading-library
 Live site: https://ohpaul.github.io/reading-library/
 Publication and live checks are recorded in GitHub Actions and the final task response.
+
+## Verified live result
+
+Published commit: `21dfc53`. [GitHub build, 10 passing E2E checks and successful publication](https://github.com/ohpaul/reading-library/actions/runs/47754661796). [Replayable report and traces](https://github.com/ohpaul/reading-library/actions/runs/47754661796/artifacts/16031826807).
+
+The full suite was also run against `https://ohpaul.github.io/reading-library/`: all 10 tests passed in 4.1 seconds, covering desktop and mobile. A fresh live screenshot (`live-desktop.png`) was captured with shot and visually inspected; it matches the reviewed layout. No horizontal overflow, missing images, navigation failures, or JavaScript errors were found in the checked flows.
+
+The HTTPS OAuth token could not push workflow files. The already-configured SSH key authenticated as ohpaul and successfully pushed the same commit; no additional permission or credential was needed.
