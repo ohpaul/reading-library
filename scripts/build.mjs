@@ -59,9 +59,9 @@ await cp(new URL("../assets/", import.meta.url), new URL("assets/", out), {
 await writeFile(
   new URL("index.html", out),
   shell({
-    title: "Commonplace",
+    title: "Library",
     body: `
-<header class="library-header"><h1>Commonplace</h1><span class="entry-count">${entries.length} entries</span></header>
+<header class="library-header"><h1>Library</h1><span class="entry-count">${entries.length} entries</span></header>
 <main id="main">
 <section id="entries" aria-label="Reading entries">${entries.map(entryHTML).join("\n")}</section>
 </main>`,
@@ -83,7 +83,7 @@ ${section.bullets?.length ? `<ul>${section.bullets.map((bullet) => `<li>${esc(bu
   await writeFile(
     new URL(`read/${entry.id}.html`, out),
     shell({
-      title: `${entry.title} | Commonplace`,
+      title: `${entry.title} | Library`,
       prefix: "../",
       body: `
 <header class="reader-header"><a href="../index.html">Back to library</a></header>
@@ -106,7 +106,7 @@ ${entry.images.length ? `<details class="source-images"><summary>Original image 
 await writeFile(
   new URL("404.html", out),
   shell({
-    title: "Page not found | Commonplace",
+    title: "Page not found | Library",
     prefix: "/reading-library/",
     body: '<main><h1>Page not found</h1><a href="/reading-library/">Back to library</a></main>',
   }),

@@ -5,7 +5,7 @@ test("browse an organized collection without search or topic controls", async ({
 }) => {
   await page.goto("./");
   await expect(
-    page.getByRole("heading", { name: "Commonplace", exact: true }),
+    page.getByRole("heading", { name: "Library", exact: true }),
   ).toBeVisible();
   await expect(page.locator(".entry-card")).toHaveCount(2);
   await expect(page.getByRole("searchbox")).toHaveCount(0);

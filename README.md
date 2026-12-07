@@ -1,4 +1,4 @@
-# Commonplace
+# Library
 
 Paul Oh’s personal reading library. Public, fast, and hosted on GitHub Pages.
 

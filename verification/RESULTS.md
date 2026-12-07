@@ -50,3 +50,5 @@ Updated the E2E acceptance check before implementation; it failed against the pr
 ## Organized serif revision
 
 Removed search and topic controls at Paul's request. Applied one Georgia font family throughout, black and white, a centered 756px content area on desktop, 24px mobile gutters, thin row separators, and aligned authors/dates. Updated E2E before implementation; the old search UI correctly failed. All 10 tests pass, including no search/filter controls, one computed font family, no horizontal overflow, reading status, article content, and source images. Visually inspected `neat-desktop.png`, `neat-mobile.png`, and `neat-reader.png`; margins and metadata alignment are consistent, and the mobile text wraps without clipping.
+
+Final name: Library. The latest presentation uses black, white and gray only, Georgia throughout, regular-weight titles without default underlines, aligned rows and margins, and no search or topic controls.

@@ -1,5 +1,5 @@
 (() => {
-  const key = "commonplace-read-v1";
+  const key = "commonplace-read-v1"; // Preserve existing reading status.
   let read = [];
   try {
     const value = JSON.parse(localStorage.getItem(key) || "[]");
