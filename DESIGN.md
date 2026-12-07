@@ -8,7 +8,7 @@ Use a static, repository-backed collection. GitHub Pages keeps source and free h
 
 ## Experience
 
-Paul requested a plain HTML presentation after reviewing the first version, referencing Paul Graham's website. Keep Commonplace as the name. Use a white background, black browser-default serif text, and one blue link color (#245a96). Native search and filter controls, a simple list of titles and authors, and single-column reading pages. No intro, shelf note, slogans, covers, cards, decorative icons, animation, or custom fonts. Preserve search, filters, reading status, all article sections, sources, and original images.
+Paul's latest direction: keep Commonplace, use one serif font family throughout, black and white, neat margins and organized rows. Georgia is the sole selected font, with the generic serif fallback only when unavailable. Center a narrow column with generous outer margins; align authors and dates within rows; use thin gray separators and quiet metadata. Remove the search bar, topic controls, intro, shelf note, covers, slogans, and decorative elements. Keep readable entry pages, source links, original images, and optional browser-local reading status.
 
 ## Content
 
@@ -24,4 +24,4 @@ David Ch: read the full X Article retrieved through FxTwitter, make structured p
 
 ## Constraints and verification
 
-No Google Chrome app, Arc automation, or CUA. Use the dedicated headless shell for E2E and ~/.local/bin/shot for screenshots. Keep the site usable without JavaScript. Test before implementation with repeatable E2E artifacts. Verify desktop, mobile, reader navigation, search, filters, reset, local reading status, sources and images. Check the published project subpath and direct reader URLs.
+No Google Chrome app, Arc automation, or CUA. Use the dedicated headless shell for E2E and ~/.local/bin/shot for screenshots. Keep the site usable without JavaScript. Test before implementation with repeatable E2E artifacts. Verify desktop, mobile, reader navigation, absence of search and topic controls, font consistency, local reading status, sources and images. Check the published project subpath and direct reader URLs.

@@ -46,3 +46,7 @@ The HTTPS OAuth token could not push workflow files. The already-configured SSH 
 Paul requested removing the introduction, shelf note, book covers, decorative styling, and promotional copy. Kept the Commonplace name, with white background, black default serif text, and one blue link accent. Both notes and original source images remain available.
 
 Updated the E2E acceptance check before implementation; it failed against the previous design. All 10 desktop/mobile E2E checks passed after the revision. Inspected `simple-desktop.png` and `simple-reader-mobile.png`: text fits, native controls wrap on small screens, and no decorative sections remain.
+
+## Organized serif revision
+
+Removed search and topic controls at Paul's request. Applied one Georgia font family throughout, black and white, a centered 756px content area on desktop, 24px mobile gutters, thin row separators, and aligned authors/dates. Updated E2E before implementation; the old search UI correctly failed. All 10 tests pass, including no search/filter controls, one computed font family, no horizontal overflow, reading status, article content, and source images. Visually inspected `neat-desktop.png`, `neat-mobile.png`, and `neat-reader.png`; margins and metadata alignment are consistent, and the mobile text wraps without clipping.

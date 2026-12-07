@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("browse, search full text, filter and reset the collection", async ({
+test("browse an organized collection without search or topic controls", async ({
   page,
 }) => {
   await page.goto("./");
@@ -8,27 +8,24 @@ test("browse, search full text, filter and reset the collection", async ({
     page.getByRole("heading", { name: "Commonplace", exact: true }),
   ).toBeVisible();
   await expect(page.locator(".entry-card")).toHaveCount(2);
-  await page.getByRole("searchbox").fill("brutally");
-  await expect(page.locator(".entry-card:visible")).toHaveCount(1);
-  await expect(page.locator(".entry-card:visible")).toContainText("Scott Wu");
-  await page.getByRole("searchbox").fill("DAVID CH");
-  await expect(page.locator(".entry-card:visible")).toHaveCount(1);
-  await expect(page.locator(".entry-card:visible")).toContainText("David Ch");
-  await page.getByRole("searchbox").fill("");
-  await page
-    .getByRole("button", { name: "Enterprise sales", exact: true })
-    .click();
-  await expect(page.locator(".entry-card:visible")).toHaveCount(1);
-  await page.getByRole("searchbox").fill("nothing-matches-this");
-  await expect(page.getByText("No results.")).toBeVisible();
-  await page.getByRole("button", { name: "Clear search and filters" }).click();
-  await expect(page.locator(".entry-card:visible")).toHaveCount(2);
-  await expect(page.locator(".book, .intro, .about, .intro-note")).toHaveCount(
-    0,
-  );
+  await expect(page.getByRole("searchbox")).toHaveCount(0);
+  await expect(
+    page.locator(".filters, .tools, .book, .intro, .about"),
+  ).toHaveCount(0);
+  await expect(
+    page.getByRole("button", { name: "Enterprise sales", exact: true }),
+  ).toHaveCount(0);
   await expect(page.getByText("A PERSONAL COMMONPLACE BOOK")).toHaveCount(0);
   await expect(page.getByText("A NOTE FROM THE SHELF")).toHaveCount(0);
-  await expect(page.getByText("Some things deserve")).toHaveCount(0);
+  const fonts = await page
+    .locator("body, h1, h2, a, time, p")
+    .evaluateAll((elements) => [
+      ...new Set(
+        elements.map((element) => getComputedStyle(element).fontFamily),
+      ),
+    ]);
+  expect(fonts).toHaveLength(1);
+  expect(fonts[0]).toContain("Georgia");
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
@@ -119,6 +116,9 @@ test("restricted local storage does not prevent browsing", async ({ page }) => {
     }),
   );
   await page.goto("./");
-  await page.getByRole("searchbox").fill("Scott");
-  await expect(page.locator(".entry-card:visible")).toHaveCount(1);
+  await expect(page.locator(".entry-card:visible")).toHaveCount(2);
+  await page
+    .getByRole("link", { name: /How to sell to the biggest companies/ })
+    .click();
+  await expect(page.locator(".reading-section")).toHaveCount(8);
 });

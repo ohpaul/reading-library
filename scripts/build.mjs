@@ -24,7 +24,6 @@ const slug = (text) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
-const topics = [...new Set(entries.flatMap((entry) => entry.topics))];
 
 function shell({ title, body, prefix = "" }) {
   return `<!doctype html>
@@ -44,21 +43,9 @@ ${body}
 }
 
 function entryHTML(entry) {
-  const search = [
-    entry.title,
-    entry.author,
-    entry.curator,
-    ...entry.topics,
-    ...entry.sections.flatMap((section) => [
-      section.title,
-      ...section.paragraphs,
-      ...(section.bullets || []),
-    ]),
-  ].join(" ");
-  return `<article class="entry-card" data-id="${esc(entry.id)}" data-topics="${esc(JSON.stringify(entry.topics))}" data-search="${esc(search)}">
+  return `<article class="entry-card" data-id="${esc(entry.id)}">
 <h2><a href="read/${esc(entry.id)}.html">${esc(entry.title)}</a></h2>
-<p>${esc(entry.author)} · ${esc(date(entry.date))} <span data-read="${esc(entry.id)}" hidden>· Read</span></p>
-<p>${entry.topics.map(esc).join(" · ")}</p>
+<div class="entry-meta"><span>${esc(entry.author)}<span data-read="${esc(entry.id)}" hidden> · Read</span></span><time datetime="${esc(entry.date)}">${esc(date(entry.date))}</time></div>
 </article>`;
 }
 
@@ -74,13 +61,9 @@ await writeFile(
   shell({
     title: "Commonplace",
     body: `
-<header><h1>Commonplace</h1></header>
+<header class="library-header"><h1>Commonplace</h1><span class="entry-count">${entries.length} entries</span></header>
 <main id="main">
-<div class="tools" hidden><label>Search <input type="search" aria-label="Search the library" autocomplete="off"></label></div>
-<p class="filters" aria-label="Filter by topic" hidden><button type="button" data-topic="all" aria-pressed="true">All</button> ${topics.map((topic) => `<button type="button" data-topic="${esc(topic)}" aria-pressed="false">${esc(topic)}</button>`).join(" ")}</p>
-<p id="search-status" role="status"><span id="result-count">${entries.length} entries</span></p>
 <section id="entries" aria-label="Reading entries">${entries.map(entryHTML).join("\n")}</section>
-<div class="empty" hidden><p>No results.</p><button type="button" id="reset">Clear search and filters</button></div>
 </main>`,
   }),
 );
@@ -103,10 +86,10 @@ ${section.bullets?.length ? `<ul>${section.bullets.map((bullet) => `<li>${esc(bu
       title: `${entry.title} | Commonplace`,
       prefix: "../",
       body: `
-<header><a href="../index.html">Back to library</a></header>
-<main id="main"><article>
+<header class="reader-header"><a href="../index.html">Back to library</a></header>
+<main id="main" class="reader"><article>
 <h1>${esc(entry.title)}</h1>
-<p>${esc(entry.author)} · ${esc(date(entry.date))}</p>
+<p class="reader-meta">${esc(entry.author)} · ${esc(date(entry.date))}</p>
 <p><a href="${esc(entry.source)}">${esc(entry.sourceLabel)}</a></p>
 <p><button type="button" data-toggle-read="${esc(entry.id)}" aria-pressed="false" hidden><span>Mark as read</span></button></p>
 <details><summary>About these notes</summary><p>${esc(entry.context)}</p><p>Reading status is saved only in this browser.</p></details>

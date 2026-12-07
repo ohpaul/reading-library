@@ -11,7 +11,7 @@ Two initial entries:
 
 ## Browse
 
-Search titles, authors, topics, and the full notes. Combine search with a topic filter, or press `/` to search. Each entry has a direct reading URL and links to its original sources. Marking an entry as read saves status only in the current browser, without an account or cross-device sync. Core browsing and reading work without JavaScript.
+The home page lists titles, authors, and publication dates in a single column. Open a title to read the notes and access the source. There is no search bar or topic filter. Marking an entry as read saves status only in the current browser, without an account or cross-device sync. Core browsing and reading work without JavaScript.
 
 ## Add a piece
 
@@ -25,7 +25,7 @@ Send a source link to the agent working on this repo, or edit `content/entries.j
 
 Read the full source before writing notes. Keep them paraphrased, preserve the source link, attribute reported claims, and distinguish a source’s promotion from independent advice. Keep original image bytes unchanged when explicitly requested.
 
-The build discovers topics and creates a page at `read/<id>.html`. Commit the content and assets to `main`; GitHub Actions builds, runs desktop/mobile E2E, and publishes only if checks pass. Update the seeded-entry acceptance assertions when adding entries; they intentionally pin the current collection.
+The build creates a page at `read/<id>.html`. Commit the content and assets to `main`; GitHub Actions builds, runs desktop/mobile E2E, and publishes only if checks pass. Update the seeded-entry acceptance assertions when adding entries; they intentionally pin the current collection.
 
 ## Local preview
 
@@ -55,6 +55,6 @@ For the live site, set `TEST_BASE_URL=https://ohpaul.github.io/reading-library/`
 
 ## Implementation
 
-Node’s built-in modules generate `_site/` from `content/entries.json` and `assets/`. No runtime dependencies, database, account, analytics, external fonts, or remote image requests are required. Playwright is a development-only dependency. The site uses browser-default serif type, black text on white, and a single blue accent for links. There are no decorative covers, custom fonts, introductory copy, or shelf note.
+Node’s built-in modules generate `_site/` from `content/entries.json` and `assets/`. No runtime dependencies, database, account, analytics, external fonts, or remote image requests are required. Playwright is a development-only dependency. The site uses one serif font family, Georgia, throughout. Text, links, borders, and controls are black, white, or gray, with consistent margins, aligned metadata, and thin row separators. There are no decorative covers, custom fonts, introductory copy, or shelf note.
 
 Paul requested the simplified presentation after reviewing the initial version. See [DESIGN.md](DESIGN.md).
