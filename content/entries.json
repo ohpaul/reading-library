@@ -1,0 +1,240 @@
+[
+  {
+    "id": "scott-wu-enterprise-sales",
+    "title": "How to sell to the biggest companies on earth",
+    "coverTitle": "The art of<br>selling big.",
+    "author": "Scott Wu",
+    "curator": "Founder Mode",
+    "kind": "Image essay",
+    "date": "2026-12-06",
+    "saved": "2026-12-07",
+    "topics": ["Enterprise sales", "Company building"],
+    "description": "Partner on the outcome. Prove the savings. Be honest about where you can help.",
+    "lead": "Scott Wu’s approach to enterprise sales starts with understanding the customer’s business. These notes bring together all eight sections from Founder Mode’s two image panels, based on Wu’s conversation with David Senra.",
+    "source": "https://x.com/Founder_Mode_/status/2129711325924442266/photo/1",
+    "sourceLabel": "Original post on X",
+    "originalTitle": "Scott Wu on how to sell to the biggest companies on earth",
+    "relatedSource": "https://x.com/davidsenra/status/2129576599511032172",
+    "relatedLabel": "Watch the David Senra interview",
+    "context": "Paraphrased reading notes from both image panels. Figures and business claims below are reported by the source, not independently verified. The panels are Founder Mode’s summary, rather than a verbatim interview transcript.",
+    "cover": "wu",
+    "minutes": 4,
+    "sections": [
+      {
+        "title": "Go where the software is",
+        "paragraphs": [
+          "Wu’s starting point is that a large share of software development happens inside banks, contractors, government agencies, and other large organizations. Cognition began with Fortune 500 customers, which the source says still make up most of its business."
+        ],
+        "bullets": [
+          "Look for organizations with substantial engineering work and a meaningful reason to change how it gets done.",
+          "The image makes the broad claim that every Fortune 500 company has more than 10,000 software engineers. Treat that as the source’s claim, rather than a verified fact about every company."
+        ]
+      },
+      {
+        "title": "Make the savings concrete",
+        "paragraphs": [
+          "The panels cite Citi’s Q3 earnings call: an expected $1.5 billion in 2026 savings through Devin, with about 30% adoption among roughly 45,000 engineers. Those numbers are presented as a customer example in the source."
+        ],
+        "bullets": [
+          "Cognition measures real tasks to estimate how much human engineering time an hour of Devin can replace.",
+          "Make value legible in the customer’s own terms: time, cost, throughput, and results."
+        ]
+      },
+      {
+        "title": "Build the deal around an outcome",
+        "paragraphs": [
+          "The commercial conversation focuses on delivering a result that matters to the customer. Deployed engineers effectively run the business of making that result happen for each account, including customers such as Citi and Wayfair."
+        ],
+        "bullets": [
+          "The panels describe customers paying for Devin usage, effectively by the hour.",
+          "Account ownership includes responsibility for delivery and realized value."
+        ]
+      },
+      {
+        "title": "Combine close partnership with usage growth",
+        "paragraphs": [
+          "The model combines the deep customer work associated with Palantir and the consumption-driven growth associated with Databricks or Snowflake. Learn strategic priorities, work alongside the customer, and let expansion follow increasing use."
+        ],
+        "bullets": [
+          "The source reports annualized net retention near 900%. That is a reported figure from the panels, not a projection for other businesses."
+        ]
+      },
+      {
+        "title": "Make room for an honest anti-sell",
+        "paragraphs": [
+          "At this scale, sales is a conversation about the customer’s AI strategy. Some meetings spend substantial time on what Cognition cannot do well. A maximal pitch may close a smaller deal while weakening the trust needed for a major partnership."
+        ],
+        "bullets": [
+          "Be specific about the limits of the product.",
+          "Work out whether you are the right partner for the problem in front of you."
+        ]
+      },
+      {
+        "title": "Understand what the customer does not need",
+        "paragraphs": [
+          "Boards and executives already recognize that AI matters. Their practical question is where to act. Wu’s rule is to be “very brutally honest with yourself” about the company’s needs and where your contribution is unnecessary."
+        ],
+        "bullets": [
+          "Bring judgment about the right use cases.",
+          "Treat a clear boundary on your role as useful information for the customer."
+        ]
+      },
+      {
+        "title": "Divide strategic work and deal execution",
+        "paragraphs": [
+          "Wu and co-founder Russell focus on the largest question: which AI use cases fit each company. The go-to-market team handles the detailed work of running deals."
+        ],
+        "bullets": [
+          "The panels identify Chris Degnan as the sales leader and describe his background as Snowflake’s tenth employee, first sales representative, and later chief revenue officer."
+        ]
+      },
+      {
+        "title": "Let relationships grow without an immediate ask",
+        "paragraphs": [
+          "Some of the strongest relationships start casually at events and develop over months or years. Degnan initially declined Cognition more than once; the team continued sharing the business and asking for his perspective."
+        ],
+        "bullets": [
+          "Stay interested in the person and their judgment beyond the immediate transaction.",
+          "The closing idea is that a less transactional relationship can become a stronger partnership."
+        ]
+      }
+    ],
+    "images": [
+      {
+        "file": "scott-wu-1.jpg",
+        "alt": "Founder Mode panel 1: go where software is, show savings, sell outcomes, and combine deep partnership with usage-based growth."
+      },
+      {
+        "file": "scott-wu-2.jpg",
+        "alt": "Founder Mode panel 2: anti-selling, understanding customer needs, dividing strategic and sales work, and building relationships."
+      }
+    ]
+  },
+  {
+    "id": "building-consumer-apps",
+    "title": "A practical playbook for building consumer apps",
+    "coverTitle": "Small apps.<br>Real demand.",
+    "author": "David Ch",
+    "curator": "David Ch",
+    "kind": "Article",
+    "date": "2026-09-24",
+    "saved": "2026-12-07",
+    "topics": ["Consumer apps", "Product design", "Company building"],
+    "description": "Find a real behavior, design the repeat loop, and ship something small enough to learn from.",
+    "lead": "David Ch argues that the opportunity in consumer mobile apps has shifted from technical execution toward demand, product judgment, and distribution. These reading notes follow the full article from the initial argument through its six-step launch process.",
+    "source": "https://x.com/i/article/2101604783157108736",
+    "sourceLabel": "Original article on X",
+    "originalTitle": "Jev studied 438,122 apps doing $10k/mo+ for me. The bar is stupidly low",
+    "relatedSource": "https://x.com/chhddavid/status/2103052210904989770",
+    "relatedLabel": "View David’s post",
+    "context": "Paraphrased notes from the full X Article, published September 24, 2026. The title’s claim about 438,122 apps is not independently verified; the retrieved body does not provide the underlying dataset or study methodology. David Ch is a co-founder of Shipper, which he recommends throughout the article.",
+    "cover": "david",
+    "minutes": 6,
+    "sections": [
+      {
+        "title": "Start with why someone buys",
+        "paragraphs": [
+          "A subscription sold to a solo founder may behave more like a consumer purchase than an enterprise contract. Price-sensitive founders compare alternatives and may decide to build the tool themselves. The more useful distinction is the motivation behind the purchase."
+        ],
+        "bullets": [
+          "Business buyers typically justify software through costs, revenue, efficiency, or a process that needs to work better.",
+          "Consumers often want a personal improvement: better sleep, stronger habits, confidence, less anxiety, or a visible sense of progress.",
+          "The article’s opportunity is a product that makes its personal benefit immediately understandable."
+        ]
+      },
+      {
+        "title": "Why the author sees an opening in mobile",
+        "paragraphs": [
+          "AI tools reduce the effort needed to make an initial app. Short-form video offers a way to reach people without a large existing audience. Mobile keeps discovery, downloading, and trying the product on one device."
+        ],
+        "bullets": [
+          "A shorter build cycle makes it cheaper to test an uncertain idea.",
+          "Treat return visits and continued use as stronger signals than launch-day downloads.",
+          "The article gives 25 returning users out of 100 downloads after a week as an illustrative promising signal, rather than a universal benchmark."
+        ]
+      },
+      {
+        "title": "Find demand in behavior",
+        "paragraphs": [
+          "The first step is to observe recurring problems before choosing a product idea. The author suggests spending five to ten intentional minutes a day looking at TikTok patterns, comments, workarounds, and repeated requests for help."
+        ],
+        "bullets": [
+          "Look for complaints, habits people want to change, insecurities, routines, identities, and things they already track.",
+          "Separate the visible trend from the underlying need. An underconsumption trend might reflect impulse spending, a desire to save, or wanting a reward for restraint.",
+          "Read comments for spontaneous requests for an app. They can reveal demand without a leading interview question."
+        ]
+      },
+      {
+        "title": "Choose a focused product shape",
+        "paragraphs": [
+          "The article groups many consumer opportunities into three useful formats. The format should make the benefit and the repeat action easy to grasp."
+        ],
+        "bullets": [
+          "Tracker: make a behavior visible through numbers, history, and progress. Examples include spending, focus, food, sleep, or workouts.",
+          "Coach: help a person reach a goal through a next action, plan, challenge, reminder, or feedback.",
+          "Utility: make one recurring annoyance pleasant to handle, such as a timer, scanner, journal, list, or calculator."
+        ]
+      },
+      {
+        "title": "Define the loop before the feature list",
+        "paragraphs": [
+          "Describe the action someone will repeat and the reward that makes repetition worthwhile. A spending product might let a person log a resisted purchase and see their savings accumulate. A focus product might turn completed sessions into visible progress."
+        ],
+        "bullets": [
+          "What promise makes someone download the app?",
+          "Can they understand its value within ten seconds?",
+          "How quickly do they get a first useful result?",
+          "What brings them back tomorrow?"
+        ]
+      },
+      {
+        "title": "Study successful interaction patterns",
+        "paragraphs": [
+          "The author recommends using five to ten successful apps around a similar problem or behavior, including adjacent products. Study the decisions behind onboarding, navigation, progress, and payment timing."
+        ],
+        "bullets": [
+          "Capture the whole journey: launch, signup, first action, empty states, feedback, reminders, paywall, and settings.",
+          "Ask when the app requests information, permission, or payment and whether the request has earned its place.",
+          "Use references to understand patterns, then design around your own product.",
+          "The article favors an obvious main action, prominent progress, clear completion feedback, and early personalization for younger consumer audiences."
+        ]
+      },
+      {
+        "title": "Use AI with a clear product brief",
+        "paragraphs": [
+          "Bring the target user, promised outcome, core loop, and visual references into a detailed brief before asking a builder to produce screens. The author uses Shipper, his own product, for this stage."
+        ],
+        "bullets": [
+          "Define the essential screens, onboarding, navigation, and one reason to return. Remove features that do not serve the first version.",
+          "Iterate with specific feedback about what users see, understand, do, and find confusing.",
+          "Keep making product decisions. A code generator does not replace judgment about the experience."
+        ]
+      },
+      {
+        "title": "Finish the loop, onboarding, and payment flow",
+        "paragraphs": [
+          "Once the main behavior works, concentrate on making the first session useful, the payment request understandable, and the experience dependable. The article suggests aiming for value within thirty seconds and using every onboarding answer you ask for."
+        ],
+        "bullets": [
+          "Ask for permissions when their purpose is clear. Defer questions that can wait.",
+          "Place a paywall after the user understands the value when the product allows it.",
+          "The author gives $4.99 weekly and $29.99 yearly as sample starting prices, to be tested rather than treated as established optimal pricing.",
+          "Test fresh starts, denied permissions, interrupted onboarding, blank fields, unusual inputs, reopening, and a next-day return. Watch another person use it without coaching."
+        ]
+      },
+      {
+        "title": "Ship a small version and learn from use",
+        "paragraphs": [
+          "The final step is a focused launch, with iOS suggested first and Android deferred until the idea earns the additional work. Avoid expanding the scope to postpone the moment of learning."
+        ],
+        "bullets": [
+          "Choose one audience, one problem, one promise, and one recurring action.",
+          "Publish, make content about the problem, and observe actual use.",
+          "Look at onboarding exits, first-action completion, next-day and next-week returns, reviews, and payment.",
+          "Improve the parts that fail, then release again. The goal of the first version is evidence that people want it."
+        ]
+      }
+    ],
+    "images": []
+  }
+]
