@@ -57,9 +57,8 @@
       b.setAttribute("aria-pressed", String(b.dataset.topic === topic)),
     );
     document.querySelector(".empty").hidden = visible !== 0;
-    const count = `${visible} ${visible === 1 ? "piece" : "pieces"}`;
+    const count = `${visible} ${visible === 1 ? "entry" : "entries"}`;
     document.querySelector("#result-count").textContent = count;
-    document.querySelector("#search-status").textContent = `${count} found`;
     const params = new URLSearchParams();
     if (search.value) params.set("q", search.value);
     if (topic !== "all") params.set("topic", topic);
@@ -82,15 +81,6 @@
     update();
     search.focus();
   });
-  const views = [...document.querySelectorAll(".view-switch button")];
-  views.forEach((button, i) =>
-    button.addEventListener("click", () => {
-      collection.dataset.view = i === 0 ? "shelf" : "list";
-      views.forEach((b) =>
-        b.setAttribute("aria-pressed", String(b === button)),
-      );
-    }),
-  );
   document.addEventListener("keydown", (event) => {
     if (
       event.key === "/" &&

@@ -40,3 +40,9 @@ Published commit: `21dfc53`. [GitHub build, 10 passing E2E checks and successful
 The full suite was also run against `https://ohpaul.github.io/reading-library/`: all 10 tests passed in 4.1 seconds, covering desktop and mobile. A fresh live screenshot (`live-desktop.png`) was captured with shot and visually inspected; it matches the reviewed layout. No horizontal overflow, missing images, navigation failures, or JavaScript errors were found in the checked flows.
 
 The HTTPS OAuth token could not push workflow files. The already-configured SSH key authenticated as ohpaul and successfully pushed the same commit; no additional permission or credential was needed.
+
+## Plain HTML revision
+
+Paul requested removing the introduction, shelf note, book covers, decorative styling, and promotional copy. Kept the Commonplace name, with white background, black default serif text, and one blue link accent. Both notes and original source images remain available.
+
+Updated the E2E acceptance check before implementation; it failed against the previous design. All 10 desktop/mobile E2E checks passed after the revision. Inspected `simple-desktop.png` and `simple-reader-mobile.png`: text fits, native controls wrap on small screens, and no decorative sections remain.

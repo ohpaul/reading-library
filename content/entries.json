@@ -2,7 +2,6 @@
   {
     "id": "scott-wu-enterprise-sales",
     "title": "How to sell to the biggest companies on earth",
-    "coverTitle": "The art of<br>selling big.",
     "author": "Scott Wu",
     "curator": "Founder Mode",
     "kind": "Image essay",
@@ -17,7 +16,6 @@
     "relatedSource": "https://x.com/davidsenra/status/2129576599511032172",
     "relatedLabel": "Watch the David Senra interview",
     "context": "Paraphrased reading notes from both image panels. Figures and business claims below are reported by the source, not independently verified. The panels are Founder Mode’s summary, rather than a verbatim interview transcript.",
-    "cover": "wu",
     "minutes": 4,
     "sections": [
       {
@@ -113,7 +111,6 @@
   {
     "id": "building-consumer-apps",
     "title": "A practical playbook for building consumer apps",
-    "coverTitle": "Small apps.<br>Real demand.",
     "author": "David Ch",
     "curator": "David Ch",
     "kind": "Article",
@@ -128,7 +125,6 @@
     "relatedSource": "https://x.com/chhddavid/status/2103052210904989770",
     "relatedLabel": "View David’s post",
     "context": "Paraphrased notes from the full X Article, published September 24, 2026. The title’s claim about 438,122 apps is not independently verified; the retrieved body does not provide the underlying dataset or study methodology. David Ch is a co-founder of Shipper, which he recommends throughout the article.",
-    "cover": "david",
     "minutes": 6,
     "sections": [
       {

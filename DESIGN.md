@@ -8,7 +8,7 @@ Use a static, repository-backed collection. GitHub Pages keeps source and free h
 
 ## Experience
 
-A personal reading room with a large serif masthead, restrained indigo accent, pale paper, tactile typographic book covers, shelf/list views, full-text search, and topic filters. Each entry opens a shareable reading page with a contents list, reading notes, source credit, and preserved image sources where supplied. No invented books, endorsements, or personal opinions attributed to Paul. On-device reading status is explicitly local.
+Paul requested a plain HTML presentation after reviewing the first version, referencing Paul Graham's website. Keep Commonplace as the name. Use a white background, black browser-default serif text, and one blue link color (#245a96). Native search and filter controls, a simple list of titles and authors, and single-column reading pages. No intro, shelf note, slogans, covers, cards, decorative icons, animation, or custom fonts. Preserve search, filters, reading status, all article sections, sources, and original images.
 
 ## Content
 
@@ -24,4 +24,4 @@ David Ch: read the full X Article retrieved through FxTwitter, make structured p
 
 ## Constraints and verification
 
-No Google Chrome app, Arc automation, or CUA. Use the dedicated headless shell for E2E and ~/.local/bin/shot for screenshots. Keep the site usable without JavaScript. Test before implementation with repeatable E2E artifacts. Verify desktop, mobile, reader navigation, search, filters, reset, shelf/list, local reading status, sources and images. Check the published project subpath and direct reader URLs.
+No Google Chrome app, Arc automation, or CUA. Use the dedicated headless shell for E2E and ~/.local/bin/shot for screenshots. Keep the site usable without JavaScript. Test before implementation with repeatable E2E artifacts. Verify desktop, mobile, reader navigation, search, filters, reset, local reading status, sources and images. Check the published project subpath and direct reader URLs.

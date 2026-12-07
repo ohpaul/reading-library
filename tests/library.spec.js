@@ -5,7 +5,7 @@ test("browse, search full text, filter and reset the collection", async ({
 }) => {
   await page.goto("./");
   await expect(
-    page.getByRole("heading", { name: "A library of things worth keeping." }),
+    page.getByRole("heading", { name: "Commonplace", exact: true }),
   ).toBeVisible();
   await expect(page.locator(".entry-card")).toHaveCount(2);
   await page.getByRole("searchbox").fill("brutally");
@@ -20,13 +20,15 @@ test("browse, search full text, filter and reset the collection", async ({
     .click();
   await expect(page.locator(".entry-card:visible")).toHaveCount(1);
   await page.getByRole("searchbox").fill("nothing-matches-this");
-  await expect(page.getByText("Nothing on this shelf yet.")).toBeVisible();
+  await expect(page.getByText("No results.")).toBeVisible();
   await page.getByRole("button", { name: "Clear search and filters" }).click();
   await expect(page.locator(".entry-card:visible")).toHaveCount(2);
-  await page.getByRole("button", { name: "List view" }).click();
-  await expect(page.locator("#entries")).toHaveAttribute("data-view", "list");
-  await page.getByRole("button", { name: "Shelf view" }).click();
-  await expect(page.locator("#entries")).toHaveAttribute("data-view", "shelf");
+  await expect(page.locator(".book, .intro, .about, .intro-note")).toHaveCount(
+    0,
+  );
+  await expect(page.getByText("A PERSONAL COMMONPLACE BOOK")).toHaveCount(0);
+  await expect(page.getByText("A NOTE FROM THE SHELF")).toHaveCount(0);
+  await expect(page.getByText("Some things deserve")).toHaveCount(0);
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= innerWidth,
