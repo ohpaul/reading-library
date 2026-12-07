@@ -58,3 +58,5 @@ For the live site, set `TEST_BASE_URL=https://ohpaul.github.io/reading-library/`
 Node’s built-in modules generate `_site/` from `content/entries.json` and `assets/`. No runtime dependencies, database, account, analytics, external fonts, or remote image requests are required. Playwright is a development-only dependency. The site uses one serif font family, Georgia, throughout. Text, links, borders, and controls are black, white, or gray, with consistent margins, aligned metadata, and thin row separators. There are no decorative covers, custom fonts, introductory copy, or shelf note.
 
 Paul requested the simplified presentation after reviewing the initial version. See [DESIGN.md](DESIGN.md).
+
+Stylesheets and scripts use content-hashed filenames in generated HTML, so new releases do not reuse older cached assets. The unversioned files remain available for previously cached HTML.

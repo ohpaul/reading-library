@@ -125,3 +125,42 @@ test("restricted local storage does not prevent browsing", async ({ page }) => {
     .click();
   await expect(page.locator(".reading-section")).toHaveCount(8);
 });
+
+test("an older cached stylesheet cannot restore blue links or collapse metadata", async ({
+  page,
+}) => {
+  await page.route("**/assets/style.css", (route) =>
+    route.fulfill({
+      contentType: "text/css",
+      body: "a,a:visited{color:blue} .entry-meta{display:block}",
+    }),
+  );
+  await page.goto("./");
+  await expect(page.locator('link[rel="stylesheet"]')).toHaveAttribute(
+    "href",
+    /assets\/style\.[a-f0-9]{12}\.css/,
+  );
+  const appearance = await page
+    .locator(".entry-card h2 a")
+    .first()
+    .evaluate((element) => {
+      const style = getComputedStyle(element);
+      return {
+        color: style.color,
+        weight: style.fontWeight,
+        decoration: style.textDecorationLine,
+      };
+    });
+  expect(appearance).toEqual({
+    color: "rgb(32, 32, 32)",
+    weight: "400",
+    decoration: "none",
+  });
+  const author = await page.locator(".entry-meta > span").first().boundingBox();
+  const date = await page.locator(".entry-meta time").first().boundingBox();
+  expect(date.x - author.x - author.width).toBeGreaterThanOrEqual(16);
+  await expect(page.locator(".entry-meta").first()).toHaveText(
+    /Scott Wu\s+Dec 6, 2026/,
+    { useInnerText: true },
+  );
+});

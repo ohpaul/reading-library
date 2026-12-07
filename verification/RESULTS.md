@@ -52,3 +52,9 @@ Updated the E2E acceptance check before implementation; it failed against the pr
 Removed search and topic controls at Paul's request. Applied one Georgia font family throughout, black and white, a centered 756px content area on desktop, 24px mobile gutters, thin row separators, and aligned authors/dates. Updated E2E before implementation; the old search UI correctly failed. All 10 tests pass, including no search/filter controls, one computed font family, no horizontal overflow, reading status, article content, and source images. Visually inspected `neat-desktop.png`, `neat-mobile.png`, and `neat-reader.png`; margins and metadata alignment are consistent, and the mobile text wraps without clipping.
 
 Final name: Library. The latest presentation uses black, white and gray only, Georgia throughout, regular-weight titles without default underlines, aligned rows and margins, and no search or topic controls.
+
+## Cached stylesheet fix
+
+GitHub Pages returns `Cache-Control: max-age=600` for the original stable CSS URL. Old CSS can therefore style new HTML with earlier blue links and lose the current metadata flex layout. CSS and JavaScript now receive content-hashed filenames. The original stable filenames remain available for cached older HTML. Added a whitespace separator between author and date as a no-CSS fallback.
+
+An E2E regression intercepts the old stylesheet URL with blue links and collapsed metadata. It failed before the change. The revised tests verify a fingerprinted stylesheet URL, black regular-weight titles without underlines, at least 16px of space between author and date, and a text separator. All 12 desktop/mobile tests passed locally.

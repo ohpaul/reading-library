@@ -1,4 +1,5 @@
 import { readFile, writeFile, mkdir, cp, rm } from "node:fs/promises";
+import { createHash } from "node:crypto";
 
 const entries = JSON.parse(
   await readFile(new URL("../content/entries.json", import.meta.url), "utf8"),
@@ -25,6 +26,19 @@ const slug = (text) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
+// Asset filenames change with their bytes, so an earlier release cannot supply
+// cached styling or scripts to new HTML.
+const styleBytes = await readFile(
+  new URL("../assets/style.css", import.meta.url),
+);
+const scriptBytes = await readFile(
+  new URL("../assets/app.js", import.meta.url),
+);
+const fingerprint = (bytes) =>
+  createHash("sha256").update(bytes).digest("hex").slice(0, 12);
+const styleFile = `style.${fingerprint(styleBytes)}.css`;
+const scriptFile = `app.${fingerprint(scriptBytes)}.js`;
+
 function shell({ title, body, prefix = "" }) {
   return `<!doctype html>
 <html lang="en">
@@ -32,8 +46,8 @@ function shell({ title, body, prefix = "" }) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
-<link rel="stylesheet" href="${prefix}assets/style.css">
-<script src="${prefix}assets/app.js" defer></script>
+<link rel="stylesheet" href="${prefix}assets/${styleFile}">
+<script src="${prefix}assets/${scriptFile}" defer></script>
 </head>
 <body>
 ${body}
@@ -44,7 +58,8 @@ ${body}
 function entryHTML(entry) {
   return `<article class="entry-card" data-id="${esc(entry.id)}">
 <h2><a href="read/${esc(entry.id)}.html">${esc(entry.title)}</a></h2>
-<div class="entry-meta"><span>${esc(entry.author)}<span data-read="${esc(entry.id)}" hidden> · Read</span></span><time datetime="${esc(entry.date)}">${esc(date(entry.date))}</time></div>
+<div class="entry-meta"><span>${esc(entry.author)}<span data-read="${esc(entry.id)}" hidden> · Read</span></span>
+<time datetime="${esc(entry.date)}">${esc(date(entry.date))}</time></div>
 </article>`;
 }
 
@@ -54,6 +69,9 @@ await mkdir(new URL("read/", out), { recursive: true });
 await cp(new URL("../assets/", import.meta.url), new URL("assets/", out), {
   recursive: true,
 });
+
+await writeFile(new URL(`assets/${styleFile}`, out), styleBytes);
+await writeFile(new URL(`assets/${scriptFile}`, out), scriptBytes);
 
 await writeFile(
   new URL("index.html", out),
