@@ -8,7 +8,7 @@ Use a static, repository-backed collection. GitHub Pages keeps source and free h
 
 ## Experience
 
-Paul's latest direction: name the site Library, use one serif font family throughout, black and white, neat margins and organized rows. Georgia is the sole selected font, with the generic serif fallback only when unavailable. Center a narrow column with generous outer margins; align authors and dates within rows; use thin gray separators and quiet metadata. Remove the search bar, topic controls, intro, shelf note, covers, slogans, and decorative elements. Keep readable entry pages, source links, original images, and optional browser-local reading status.
+Paul's latest direction: name the site Library, use one serif font family throughout, black and white, neat margins and organized rows. Georgia is the sole selected font, with the generic serif fallback only when unavailable. Center a narrow column with generous outer margins; align authors and dates within rows; use thin gray separators and quiet metadata. No GitHub link or footer on the site. Remove the search bar, topic controls, intro, shelf note, covers, slogans, and decorative elements. Keep readable entry pages, source links, original images, and optional browser-local reading status.
 
 ## Content
 

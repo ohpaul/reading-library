@@ -37,7 +37,6 @@ function shell({ title, body, prefix = "" }) {
 </head>
 <body>
 ${body}
-<footer><a href="https://github.com/ohpaul/reading-library">GitHub</a></footer>
 </body>
 </html>`;
 }

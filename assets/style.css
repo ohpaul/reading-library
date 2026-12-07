@@ -86,11 +86,7 @@ summary:focus-visible {
 .entry-meta time {
   white-space: nowrap;
 }
-footer {
-  margin-top: 40px;
-  font-size: 13px;
-  color: #777;
-}
+
 .reader-header {
   margin-bottom: 36px;
   font-size: 14px;

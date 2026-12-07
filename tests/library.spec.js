@@ -8,6 +8,9 @@ test("browse an organized collection without search or topic controls", async ({
     page.getByRole("heading", { name: "Library", exact: true }),
   ).toBeVisible();
   await expect(page.locator(".entry-card")).toHaveCount(2);
+  await expect(
+    page.getByRole("link", { name: "GitHub", exact: true }),
+  ).toHaveCount(0, { timeout: 100 });
   await expect(page.getByRole("searchbox")).toHaveCount(0);
   await expect(
     page.locator(".filters, .tools, .book, .intro, .about"),
